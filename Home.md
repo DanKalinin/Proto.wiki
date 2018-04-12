@@ -84,3 +84,39 @@ Demo app screenshot:
 **4. File upload**
 
 File uploading feature can be used to perform the server firmware OTA update. The example below illustrates that.
+
+```objective-c
+#pragma mark - Actions
+
+- (IBAction)startUpload {
+    [super viewDidLoad];
+
+    NSURL *url = [NSBundle.mainBundle URLForResource:@"new_firmware" withExtension:@"zip"];
+    data = [NSMutableData dataWithContentsOfURL:url];
+    
+    self.upload = [self.client uploadData:data toPath:@"uploads/new_firmware.zip"];
+    [self.upload.delegates addObject:self];
+}
+
+- (IBAction)cancelUpload {
+    [self.upload cancel];
+}
+
+#pragma mark - Upload
+
+- (void)loadDidEnd:(ProtoLoad *)upload {
+    if (upload.errors.count == 0) {
+        NSLog(@"Upload completed");
+
+        // Unzip firmware command
+
+        // Launch firmware command
+    } else {
+        NSLog(@"Error - %@", upload.errors.firstObject.localizedDescription);
+    }
+}
+
+- (void)loadDidUpdateProgress:(ProtoLoad *)upload {
+    NSLog(@"Percent completed - %f", upload.progress.fractionCompleted);
+}
+```
