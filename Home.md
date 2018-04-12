@@ -18,7 +18,7 @@ Consider we have a basic client-server application. The server side is implement
 
 Let's define the RPC API to set RGB LED color. Protobuf message declaration language is used for that.
 
-`
+```
 // SetColor method
 
 message LEDSetColor {
@@ -35,4 +35,4 @@ message LEDColorChanged {
     double green = 2;
     double blue = 3;
 }
-`
+```
