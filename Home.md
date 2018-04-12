@@ -38,3 +38,21 @@ message LEDColorChanged {
 ```
 
 Save this file as `api.proto` and compile it using the following command: `protoc --python_out=. --objc_out=. api.proto`. Move generated files to python server and iOS client projects.
+
+**2. Client implementation**
+
+Set LED to any color when button is pressed. Code below illustrates that.
+
+```objective-c
+PB3LEDSetColor *setColor = PB3LEDSetColor.message;
+setColor.red = 0.7;
+setColor.green = 0.3;
+setColor.blue = 0.5;
+[self.client call:setColor completion:^(PB3LEDSetColor *result, NSError *error) {
+    if (error) {
+        NSLog(@"Error - %@", error.localizedDescription);
+    } else {
+        NSLog(@"LED color set");
+    }
+}];
+```
