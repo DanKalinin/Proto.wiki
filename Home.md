@@ -48,6 +48,7 @@ PB3LEDSetColor *setColor = PB3LEDSetColor.message;
 setColor.red = 0.7;
 setColor.green = 0.3;
 setColor.blue = 0.5;
+
 [self.client call:setColor completion:^(PB3LEDSetColor *result, NSError *error) {
     if (error) {
         NSLog(@"Error - %@", error.localizedDescription);
