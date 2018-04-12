@@ -62,7 +62,7 @@ setColor.blue = 0.5;
 Implement the client message handler in server class:
 
 ```python
-async def LEDSetColor(self, client, red=0.0, green=0.0, blue=0.0):
+async def LEDSetColor(self, client, red, green, blue):
 
     # Set LED color to received value
 
