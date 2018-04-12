@@ -80,3 +80,7 @@ async def LEDSetColor(self, client, red, green, blue):
 Demo app screenshot:
 
 ![](Files/rgb_led_demo.png)
+
+**4. File upload**
+
+File uploading feature can be used to perform the server firmware OTA update.
