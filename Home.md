@@ -78,3 +78,5 @@ async def LEDSetColor(self, client, red, green, blue):
 ```
 
 Demo app screenshot:
+
+![](Files/RGB LED demo.pgn)
