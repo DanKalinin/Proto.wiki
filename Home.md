@@ -8,4 +8,4 @@ Additional transports can be easily added.
 
 ## Functionality
 
-Library provides the easy communication way for client-server applications. Developers can define their own RPC APIs and use them in their applications. As well library provides file uploading/downloading facilities allowing to transmit large amount of data across distributed application nodes.
+Library provides the easy communication way for client-server applications. Developers can define their own RPC APIs and use them in their applications. As well library provides file uploading/downloading facilities allowing to transmit large amount of data across distributed application nodes (ex. Firmware updates).
