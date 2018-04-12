@@ -64,15 +64,15 @@ Implement the client message handler in server class:
 ```python
 async def LEDSetColor(self, client, red=0.0, green=0.0, blue=0.0):
 
-	# Set LED color to received value
+    # Set LED color to received value
 
-	self.led.red.set_level(red)
-	self.led.green.set_level(green)
-	self.led.blue.set_level(blue)
+    self.led.red.set_level(red)
+    self.led.green.set_level(green)
+    self.led.blue.set_level(blue)
 
-	# Inform other connected clients that color is changed. They can update the application UI.
+    # Inform other connected clients that color is changed. They can update the application UI.
 
-	await client.others.LEDColorChanged(red=red, green=green, blue=blue)
+    await client.others.LEDColorChanged(red=red, green=green, blue=blue)
 
-	return True
+    return True
 ```
