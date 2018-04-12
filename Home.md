@@ -16,9 +16,23 @@ Consider we have a basic client-server application. The server side is implement
 
 **1. RPC API definition**
 
-Let's define the RPC API to set RGB LED color. Protobuf 3 declaration language is used for that.
+Let's define the RPC API to set RGB LED color. Protobuf message declaration language is used for that.
 
-api.proto
 `
-hello()
+// SetColor method
+
+message LEDSetColor {
+    double red = 1;
+    double green = 2;
+    double blue = 3;
+    bool ret = 15;
+}
+
+// ColorChanged signal
+
+message LEDColorChanged {
+    double red = 1;
+    double green = 2;
+    double blue = 3;
+}
 `
