@@ -91,9 +91,7 @@ File uploading feature can be used to perform the server firmware OTA update. Th
 - (IBAction)startUpload {
     NSURL *url = [NSBundle.mainBundle URLForResource:@"new_firmware" withExtension:@"zip"];
     data = [NSMutableData dataWithContentsOfURL:url];
-    
-    self.upload = [self.client uploadData:data toPath:@"uploads/new_firmware.zip"];
-    [self.upload.delegates addObject:self];
+    self.upload = [self.client uploadData:data toPath:@"uploads/new_firmware.zip" delegate:self];
 }
 
 - (IBAction)cancelUpload {
