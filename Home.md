@@ -106,9 +106,9 @@ File uploading feature can be used to perform the server firmware OTA update. Th
     if (upload.errors.count == 0) {
         NSLog(@"Upload completed");
 
-        // Unzip firmware command
+        // Unzip firmware
 
-        // Launch firmware command
+        // Launch firmware
     } else {
         NSLog(@"Error - %@", upload.errors.firstObject.localizedDescription);
     }
