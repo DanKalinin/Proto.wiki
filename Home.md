@@ -77,4 +77,4 @@ async def LEDSetColor(self, client, red, green, blue):
     return True
 ```
 
-Demo app screenshots:
+Demo app screenshot:
