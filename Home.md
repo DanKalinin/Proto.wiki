@@ -37,4 +37,4 @@ message LEDColorChanged {
 }
 ```
 
-Save this file as `api.proto` and compile it using the following command: `protoc --python_out=. --objc_out=. api.proto`. Move output files to python server and iOS client projects.
+Save this file as `api.proto` and compile it using the following command: `protoc --python_out=. --objc_out=. api.proto`. Move generated files to python server and iOS client projects.
