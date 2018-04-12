@@ -16,6 +16,9 @@ Consider we have a basic client-server application. The server side is implement
 
 **1. RPC API definition**
 
+Let's define the RPC API to set RGB LED color.
+
+api.proto
 `
 hello()
 `
