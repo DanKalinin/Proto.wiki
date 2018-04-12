@@ -8,4 +8,4 @@ Additional transports can be easily added.
 
 ## Functionality
 
-Library provides the easy communication way between the clients and servers. Developers can define their own RPC API consisting of methods and signals and use them to communicate 
+Library provides the easy communication way between the clients and servers.
