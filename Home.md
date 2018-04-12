@@ -16,7 +16,7 @@ Consider we have a basic client-server application. The server side is implement
 
 **1. RPC API definition**
 
-Let's define the RPC API to set RGB LED color.
+Let's define the RPC API to set RGB LED color. We use for that Protobuf 3 language.
 
 api.proto
 `
