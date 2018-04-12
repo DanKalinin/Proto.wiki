@@ -5,3 +5,6 @@ Bidirectional RPC communication framework based on lightweight Google Protobuf m
 * TCP socket
 
 Additional transports can be easily added.
+
+## Functionality
+
