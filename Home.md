@@ -9,3 +9,7 @@ Additional transports can be easily added.
 ## Functionality
 
 Library provides the easy communication way for client-server applications. Developers can define their own RPC APIs and use them in their applications. As well library provides file uploading/downloading facilities allowing to transmit large amount of data across distributed application nodes (ex. Firmware updates).
+
+## Examples
+
+Consider we have a basic client-server application. The server side is implemented on Raspberry Pi board, which is connected to RGB LED. Server is listening for incoming messages from clients and sets the LED color to value received from the client.
