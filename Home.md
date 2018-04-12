@@ -12,7 +12,7 @@ Library provides the easy communication way for client-server applications. Deve
 
 ## Examples
 
-Consider we have a basic client-server application. The server side is implemented on Raspberry Pi board, which is connected to RGB LED. Server is listening for incoming messages from clients and sets the LED color to value received from the client. Is's also notifies other connected clients when LED color is changed.
+Consider we have a basic client-server application. The server side is implemented on Raspberry Pi board, which is connected to RGB LED. Server is listening for incoming messages from clients and sets the LED color to value received from the client. It's also notifies other connected clients when LED color is changed.
 
 **1. RPC API definition**
 
