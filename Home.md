@@ -83,4 +83,4 @@ Demo app screenshot:
 
 **4. File upload**
 
-File uploading feature can be used to perform the server firmware OTA update.
+File uploading feature can be used to perform the server firmware OTA update. The example below illustrates that.
